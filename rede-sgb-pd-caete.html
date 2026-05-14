@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rede SGB de P&D — Unidade Caeté — CGA</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* adaptações locais: layout do conteúdo abaixo do header */
+    .project-page{ color:var(--texto, #1d2b3f); background:#ffffff; padding:48px 0; }
+    .project-title{ font-size:36px; margin:0 0 8px; color:var(--texto, #1d2b3f); font-weight:900; }
+    .project-meta{ color:#55708f; font-weight:700; margin-bottom:18px; }
+    .content-grid{
+      display:grid;
+      grid-template-columns:1fr 360px;
+      gap:28px;
+      align-items:start;
+      align-content:start;
+      grid-auto-rows: min-content;
+    }
+    .content-grid > section{ display:flex; flex-direction:column; gap:18px; align-self:start; }
+    .content-grid > aside{ display:flex; flex-direction:column; gap:18px; align-self:start; justify-content:flex-start; }
+    .project-card{ background:#fff; padding:22px; border-radius:16px; box-shadow:var(--sombra); color:var(--texto, #1d2b3f); }
+    @media (max-width:900px){ .content-grid{ grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <header class="hero" id="inicio">
+    <div class="container nav">
+      <div class="brand">
+        <img alt="Logo SGB" src="img/Marca_SGB_horizontal_branca+simboloColorido.png" />
+      </div>
+      <nav class="nav-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#publicacoes">Publicações</a>
+        <a href="#parceiros">Parceiros</a>
+        <a href="#equipe">Equipe</a>
+      </nav>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-copy">
+        <h1>Geociências aplicadas para pesquisa, inovação e desenvolvimento</h1>
+        <p>O CGA integra competências em geociências, dados, laboratório e inovação para apoiar projetos estratégicos, gerar conhecimento aplicado e fortalecer a atuação científica e tecnológica do SGB.</p>
+
+      </div>
+    </div>
+  </header>
+
+  <main class="project-page">
+    <div class="container">
+      <h1 class="project-title">Rede SGB de P&D — Unidade Caeté</h1>
+      <div class="project-meta">Área: Rochas e fluidos • Status: Em desenvolvimento</div>
+
+      <div class="content-grid">
+        <section>
+          <div class="project-card">
+            <h2>Resumo do projeto</h2>
+            <p>
+              Estruturação da unidade Caeté da Rede SGB de Pesquisa & Desenvolvimento, com foco em amostras de rochas e fluidos de bacias petrolíferas, integração laboratorial e geração de dados padronizados para P&D.
+            </p>
+
+            <h3 style="margin-top:18px">Objetivos</h3>
+            <ul>
+              <li>Organizar coleções de amostras e metadados associados.</li>
+              <li>Padronizar fluxos analíticos e protocolos laboratoriais.</li>
+              <li>Fornecer suporte técnico-científico a projetos institucionais e parceiros.</li>
+            </ul>
+
+            <h3 style="margin-top:18px">Atividades principais</h3>
+            <ul>
+              <li>Catalogação e acondicionamento de amostras.</li>
+              <li>Implementação de ensaios físico-químicos e geocronológicos.</li>
+              <li>Desenvolvimento de base de dados interoperável e serviços de acesso.</li>
+            </ul>
+
+            <h3 style="margin-top:18px">Cronograma (exemplo)</h3>
+            <ol>
+              <li>Fase 1 — Inventário e padronização (2-3 meses)</li>
+              <li>Fase 2 — Instalação de procedimentos e treinamento (3-5 meses)</li>
+              <li>Fase 3 — Operação assistida e integração de dados (2 meses)</li>
+            </ol>
+
+            <div style="display:flex;gap:12px;margin-top:18px;flex-wrap:wrap">
+              <a class="btn primary" href="#" aria-label="Ver relatório técnico">Ver relatório técnico</a>
+              <a class="btn secondary" href="#" aria-label="Contato do projeto">Contato</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h3>Equipe envolvida</h3>
+            <ul>
+              <li>Coordenador: Dr. Exemplo C.</li>
+              <li>Técnicos de laboratório: Equipe Caeté</li>
+              <li>Parceiros: Unidades da Rede SGB</li>
+            </ul>
+          </div>
+        </section>
+
+        <aside>
+          <div class="project-card">
+            <h3>Documentos</h3>
+            <ul>
+              <li><a href="#" target="_blank" rel="noopener">Plano de amostragem (PDF)</a></li>
+              <li><a href="#" target="_blank" rel="noopener">Protocolo analítico (PDF)</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" style="margin-top:36px">
+    <div class="container footer-bar">
+      <span>Centro de Geociências Aplicadas (CGA)</span>
+    </div>
+  </footer>
+</body>
+</html>

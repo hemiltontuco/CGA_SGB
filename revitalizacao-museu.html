@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Revitalização do Museu de Ciências da Terra — CGA</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* pequenas adaptações locais para a página de detalhe (aplicam-se apenas abaixo do header) */
+    :root{ /* garante variáveis caso o styles.css não tenha sido carregado ainda */ }
+    /* conteúdo da página de projeto (fora do header) deve ter texto escuro sobre fundo claro */
+    .project-page{ color:var(--texto, #1d2b3f); background:#ffffff; padding:48px 0; }
+    .project-title{ font-size:36px; margin:0 0 8px; color:var(--texto, #1d2b3f); font-weight:900; }
+    .project-meta{ color:#55708f; font-weight:700; margin-bottom:18px; }
+    .content-grid{
+      display:grid;
+      grid-template-columns:1fr 360px;
+      gap:28px;
+      align-items:start;
+      align-content:start;
+      grid-auto-rows: min-content;
+    }
+    /* garantir que ambas colunas iniciem no topo e usem espaçamento interno coerente */
+    .content-grid > section{ display:flex; flex-direction:column; gap:18px; align-self:start; }
+    .content-grid > aside{ display:flex; flex-direction:column; gap:18px; align-self:start; justify-content:flex-start; }
+    .project-card{ background:#fff; padding:22px; border-radius:16px; box-shadow:var(--sombra); color:var(--texto, #1d2b3f); }
+    .gallery img{ width:100%; border-radius:12px; display:block; margin-bottom:12px; object-fit:cover; }
+    @media (max-width:900px){ .content-grid{ grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <header class="hero" id="inicio">
+    <div class="container nav">
+      <div class="brand">
+        <img alt="Logo SGB" src="img/Marca_SGB_horizontal_branca+simboloColorido.png" />
+      </div>
+      <nav class="nav-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#publicacoes">Publicações</a>
+        <a href="#parceiros">Parceiros</a>
+        <a href="#equipe">Equipe</a>
+      </nav>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-copy">
+        <h1>Geociências aplicadas para pesquisa, inovação e desenvolvimento</h1>
+        <p>O CGA integra competências em geociências, dados, laboratório e inovação para apoiar projetos estratégicos, gerar conhecimento aplicado e fortalecer a atuação científica e tecnológica do SGB.</p>
+
+      </div>
+
+    </div>
+  </header>
+
+  <!-- nova área específica do projeto (fora do header) -->
+  <main class="project-page">
+    <div class="container">
+      <!-- título do projeto / meta — colocado abaixo do header para não alterar o header original -->
+      <h1 class="project-title">Revitalização do Museu de Ciências da Terra</h1>
+      <div class="project-meta">Área: Museu e laboratórios • Status: Em planejamento</div>
+
+      <div class="content-grid">
+
+        <section>
+          <div class="project-card">
+            <h2>Resumo do projeto</h2>
+            <p>
+              O projeto contempla reformas de salas expositivas, climatização para preservação de amostras, atualização de displays interativos, digitalização de acervos e criação de roteiros educativos para visitantes.
+            </p>
+
+            <h3 style="margin-top:18px">Objetivos</h3>
+            <ul>
+              <li>Preservar e catalogar o acervo histórico e científico.</li>
+              <li>Modernizar exposições com recursos multimídia.</li>
+              <li>Integrar atividades de pesquisa e educação pública.</li>
+            </ul>
+
+            <h3 style="margin-top:18px">Cronograma (exemplo)</h3>
+            <ol>
+              <li>Fase 1 — Diagnóstico e projeto executivo (3 meses)</li>
+              <li>Fase 2 — Adequações físicas e equipamentos (6 meses)</li>
+              <li>Fase 3 — Montagem de exposições e abertura (2 meses)</li>
+            </ol>
+
+            <div style="display:flex;gap:12px;margin-top:18px;flex-wrap:wrap">
+              <a class="btn primary" href="#" aria-label="Ver mais detalhes">Ver relatório técnico</a>
+              <a class="btn secondary" href="#" aria-label="Contato do projeto">Contato</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <h3>Equipe envolvida</h3>
+            <ul>
+              <li>Coordenador: Dr. Exemplo N.</li>
+              <li>Pesquisadores: Equipe CGA</li>
+              <li>Parceiros: Museu, redes de pesquisa</li>
+            </ul>
+          </div>
+        </section>
+
+        <aside>
+          <div class="project-card">
+             <h3>Documentos</h3>
+             <ul>
+               <li><a href="#" target="_blank" rel="noopener">Termo de referência (PDF)</a></li>
+               <li><a href="#" target="_blank" rel="noopener">Planta baixa (PDF)</a></li>
+             </ul>
+           </div>
+        </aside>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" style="margin-top:36px">
+    <div class="container footer-bar">
+      <span>Centro de Geociências Aplicadas (CGA)</span>
+    </div>
+  </footer>
+</body>
+</html>
